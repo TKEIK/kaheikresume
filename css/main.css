@@ -138,3 +138,8 @@ footer a:not(.nav-link) {
   .page-break {
     padding-top: 5rem;
     page-break-before: always; } }
+
+/* Stop slide-in animations from making the page scroll sideways on narrow screens */
+body {
+  overflow-x: clip;
+}
